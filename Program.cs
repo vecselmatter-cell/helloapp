@@ -12,7 +12,7 @@ class Program
 
     static void SayHello()
     {
-        Console.WriteLine("hello");
+        Console.WriteLine("hello everyone");
     }
 
     static void Main(string[] args)
